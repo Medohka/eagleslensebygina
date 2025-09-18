@@ -10,7 +10,7 @@ body {
     text-align: center;
 }
  .wel{
-    color: white;
+    
     font-weight: bold;
     font-size: 2.5rem;
     text-align: left;
@@ -35,11 +35,18 @@ header {
     background: rgba(0, 0, 0, 0.2);
     position: fixed;
     background-color: #1B1F3B;
-    width: 98%;
+    max-width: 100%;
     
     z-index: 1000;
     
 
+}
+.main-nav ul {
+    list-style-type: none;
+    margin: 0%;
+    padding:0;
+    display:flex;
+    justify-content: flex-end;
 }
 
 nav ul {
@@ -64,8 +71,9 @@ nav ul li a:hover {
 }
 
 .hero {
-    padding: 100px 20px;
-    background: linear-gradient(135deg, #a9a9a9, #1B1F3B);
+    padding: 120px 15px;
+    color: #1B1F3B;
+    background: linear-gradient(225deg,rgb(255,255, 255), #e7e4e4);
 }
 
 .hero h2 {
@@ -123,10 +131,10 @@ footer {
 
 /* Glowing text effect */
 .glow {
-    font-size: 2rem;
+    font-size: 15px;
     text-transform: uppercase;
     color: gold;
-    text-shadow: 0 0 5px #c6bb9f, 0 0 10px #b5aa8e, 0 0 20px rgba(0,0,0,0.4);
+    text-shadow: 0 0 5px #715a1e, 0 0 10px #2e250c, 0 0 20px rgba(0,0,0,0.4);
 }
 /* Flip Card Container */
 .flip-card {
